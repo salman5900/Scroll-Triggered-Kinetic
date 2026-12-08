@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T16:36:00Z",
+  "title": "Design System: Kinetic Atelier",
+  "extensions": {
+    "colorMeta": {
+      "stone-bone": {
+        "role": "primary",
+        "displayName": "Warm Stone-Bone",
+        "canonical": "oklch(96.4% 0.006 85)",
+        "tonalRamp": [
+          "oklch(18% 0.004 85)",
+          "oklch(28% 0.005 85)",
+          "oklch(40% 0.006 85)",
+          "oklch(54% 0.006 85)",
+          "oklch(68% 0.006 85)",
+          "oklch(80% 0.006 85)",
+          "oklch(90% 0.006 85)",
+          "oklch(96.4% 0.006 85)"
+        ]
+      },
+      "obsidian-ground": {
+        "role": "primary",
+        "displayName": "Matte Obsidian Ground",
+        "canonical": "oklch(15.4% 0 0)",
+        "tonalRamp": [
+          "oklch(15.4% 0 0)",
+          "oklch(22% 0 0)",
+          "oklch(32% 0 0)",
+          "oklch(44% 0 0)",
+          "oklch(56% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "obsidian-surface": {
+        "role": "neutral",
+        "displayName": "Obsidian Surface",
+        "canonical": "oklch(19.1% 0 0)",
+        "tonalRamp": [
+          "oklch(19.1% 0 0)",
+          "oklch(28% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(76% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "obsidian-elevated": {
+        "role": "neutral",
+        "displayName": "Obsidian Elevated",
+        "canonical": "oklch(22.2% 0 0)",
+        "tonalRamp": [
+          "oklch(22.2% 0 0)",
+          "oklch(31% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(54% 0 0)",
+          "oklch(66% 0 0)",
+          "oklch(78% 0 0)",
+          "oklch(88% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "obsidian-drawer": {
+        "role": "neutral",
+        "displayName": "Obsidian Drawer Surface",
+        "canonical": "oklch(16.4% 0 0)",
+        "tonalRamp": [
+          "oklch(16.4% 0 0)",
+          "oklch(24% 0 0)",
+          "oklch(34% 0 0)",
+          "oklch(46% 0 0)",
+          "oklch(58% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "stone-bone-muted": {
+        "role": "neutral",
+        "displayName": "Stone-Bone Muted",
+        "canonical": "oklch(96.4% 0.006 85 / 0.64)",
+        "tonalRamp": [
+          "oklch(18% 0.004 85)",
+          "oklch(29% 0.005 85)",
+          "oklch(41% 0.005 85)",
+          "oklch(54% 0.006 85)",
+          "oklch(67% 0.006 85)",
+          "oklch(79% 0.006 85)",
+          "oklch(89% 0.006 85)",
+          "oklch(96.4% 0.006 85)"
+        ]
+      },
+      "stone-bone-hairline": {
+        "role": "neutral",
+        "displayName": "Stone-Bone Hairline",
+        "canonical": "oklch(96.4% 0.006 85 / 0.12)",
+        "tonalRamp": [
+          "oklch(16% 0.003 85)",
+          "oklch(26% 0.004 85)",
+          "oklch(38% 0.004 85)",
+          "oklch(50% 0.005 85)",
+          "oklch(63% 0.005 85)",
+          "oklch(76% 0.005 85)",
+          "oklch(88% 0.005 85)",
+          "oklch(96.4% 0.006 85)"
+        ]
+      },
+      "stage-scrim": {
+        "role": "neutral",
+        "displayName": "Inspection Stage Scrim",
+        "canonical": "oklch(0% 0 0 / 0.75)",
+        "tonalRamp": [
+          "oklch(0% 0 0 / 0.90)",
+          "oklch(0% 0 0 / 0.75)",
+          "oklch(0% 0 0 / 0.60)",
+          "oklch(0% 0 0 / 0.45)",
+          "oklch(0% 0 0 / 0.25)",
+          "oklch(0% 0 0 / 0.15)",
+          "oklch(45% 0 0)",
+          "oklch(85% 0 0)"
+        ]
+      },
+      "reflection-mask-stop": {
+        "role": "neutral",
+        "displayName": "Aluminum Reflection Mask Stop",
+        "canonical": "oklch(0% 0 0 / 0.95)",
+        "tonalRamp": [
+          "oklch(0% 0 0 / 0.95)",
+          "oklch(0% 0 0 / 0.80)",
+          "oklch(0% 0 0 / 0.60)",
+          "oklch(0% 0 0 / 0.45)",
+          "oklch(0% 0 0 / 0.30)",
+          "oklch(0% 0 0 / 0.16)",
+          "oklch(0% 0 0 / 0.05)",
+          "oklch(0% 0 0 / 0)"
+        ]
+      },
+      "accent-travertine": {
+        "role": "secondary",
+        "displayName": "Warm Travertine",
+        "canonical": "oklch(82.2% 0.044 84)",
+        "tonalRamp": [
+          "oklch(18% 0.015 84)",
+          "oklch(30% 0.025 84)",
+          "oklch(43% 0.035 84)",
+          "oklch(57% 0.042 84)",
+          "oklch(70% 0.044 84)",
+          "oklch(82.2% 0.044 84)",
+          "oklch(90% 0.025 84)",
+          "oklch(95% 0.012 84)"
+        ]
+      },
+      "accent-espresso": {
+        "role": "secondary",
+        "displayName": "Espresso Mocha",
+        "canonical": "oklch(55.4% 0.045 55)",
+        "tonalRamp": [
+          "oklch(18% 0.02 55)",
+          "oklch(29% 0.032 55)",
+          "oklch(42% 0.042 55)",
+          "oklch(55.4% 0.045 55)",
+          "oklch(68% 0.038 55)",
+          "oklch(80% 0.028 55)",
+          "oklch(89% 0.016 55)",
+          "oklch(95% 0.008 55)"
+        ]
+      },
+      "accent-pewter": {
+        "role": "secondary",
+        "displayName": "Brushed Pewter",
+        "canonical": "oklch(71.1% 0.035 256)",
+        "tonalRamp": [
+          "oklch(18% 0.014 256)",
+          "oklch(29% 0.022 256)",
+          "oklch(42% 0.03 256)",
+          "oklch(56% 0.035 256)",
+          "oklch(71.1% 0.035 256)",
+          "oklch(81% 0.026 256)",
+          "oklch(89% 0.016 256)",
+          "oklch(95% 0.008 256)"
+        ]
+      },
+      "accent-dune": {
+        "role": "secondary",
+        "displayName": "Dune Sand",
+        "canonical": "oklch(76.4% 0.038 76)",
+        "tonalRamp": [
+          "oklch(18% 0.014 76)",
+          "oklch(30% 0.024 76)",
+          "oklch(44% 0.032 76)",
+          "oklch(58% 0.038 76)",
+          "oklch(76.4% 0.038 76)",
+          "oklch(84% 0.028 76)",
+          "oklch(91% 0.016 76)",
+          "oklch(95% 0.008 76)"
+        ]
+      },
+      "accent-moss": {
+        "role": "secondary",
+        "displayName": "Moss Nubuck",
+        "canonical": "oklch(63.4% 0.056 116)",
+        "tonalRamp": [
+          "oklch(18% 0.02 116)",
+          "oklch(30% 0.034 116)",
+          "oklch(44% 0.046 116)",
+          "oklch(63.4% 0.056 116)",
+          "oklch(73% 0.046 116)",
+          "oklch(82% 0.032 116)",
+          "oklch(90% 0.018 116)",
+          "oklch(95% 0.008 116)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Light weight-300 Basalt Wall Hero statement (Form. / Craft. / Motion.) and /archive page header (Season 26 Archive.)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Light weight-300 Inspection Stage silhouette title (layout='position') and TopNav drawer route titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Light weight-300 Borderless Archive gallery item heading (layout='position') and price readout."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Archive gallery intro, Inspection Stage editorial prose, colorway swatch names, and material notes."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tracked uppercase TopNav micro-links, SCROLL cue, rack hover tags, filter pills, spec keys, and reservation triggers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "archive-cta-pill",
+        "value": "0 14px 34px rgba(0, 0, 0, 0.65)",
+        "purpose": "Grounds the fixed bottom-center FULL ARCHIVE (16) pill above the showroom floor."
+      },
+      {
+        "name": "basalt-hero-text",
+        "value": "drop-shadow(0 2px 18px rgba(0, 0, 0, 0.45))",
+        "purpose": "Preserves crisp legibility of light Form. / Craft. / Motion. type directly over dark veined basalt."
+      },
+      {
+        "name": "wall-rack-directional",
+        "value": "drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.45))",
+        "purpose": "Casts directional microcement wall depth behind seated aluminum-shelf silhouettes at rest."
+      },
+      {
+        "name": "wall-rack-hover-lift",
+        "value": "drop-shadow(0 14px 18px rgba(0, 0, 0, 0.55))",
+        "purpose": "Anchors elevated aluminum-shelf silhouettes during hover inspection."
+      },
+      {
+        "name": "silhouette-archive",
+        "value": "drop-shadow(0 18px 24px rgba(0, 0, 0, 0.8))",
+        "purpose": "Grounds borderless /archive gallery cutouts above bg-black/90 contact lines."
+      },
+      {
+        "name": "silhouette-stage",
+        "value": "drop-shadow(0 30px 42px rgba(0, 0, 0, 0.85))",
+        "purpose": "Separates the weightlessly floating shoe above its breathing tonal plinth shadow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "lenis-lerp",
+        "value": "lerp: 0.09, wheelMultiplier: 0.95, touchMultiplier: 1.2",
+        "purpose": "Deterministic smooth scroll smoothing synchronized onto the GSAP ticker (lagSmoothing(0))."
+      },
+      {
+        "name": "basalt-wall-pan",
+        "value": "0.0 -> 0.22 (hero-wall-copy xPercent: -120, opacity: 0; hero-scroll-cue 0.0 -> 0.06 opacity: 0, y: -8)",
+        "purpose": "Wall-stick horizontal pan sweeping Form. / Craft. / Motion. leftward out of frame with the basalt wall."
+      },
+      {
+        "name": "canvas-frame-scrub",
+        "value": "end: +=3200, scrub: true, frames: 0.0 -> 0.84 (240 WebP 24fps), settle: 0.78 -> 0.94, rackReady: >= 0.82",
+        "purpose": "Scroll-driven 240-frame native 24fps arrival scrub and 3-shelf aluminum Wall Rack hand-off."
+      },
+      {
+        "name": "shelf-hover-lift",
+        "value": "0.34s cubic-bezier(0.22, 1, 0.36, 1) (y: -10, scale: rowScale * 1.07, siblings opacity: 0.6)",
+        "purpose": "Shelf hover elevation, museum-lighting clear, AO contact narrowing, reflection fade, and sibling dimming."
+      },
+      {
+        "name": "stage-weightless-float",
+        "value": "y: [-6, 6, -6] (4.5s ease-in-out infinite, rotate: 0) + radial glow breath (opacity: [0.72, 1, 0.72])",
+        "purpose": "Pure vertical suspension and breathing plinth/radial light inside the bg-black/75 Inspection Stage."
+      },
+      {
+        "name": "reduced-motion-fallback",
+        "value": "0.01s (hero-wall-copy/cue autoAlpha: 0, frame: 239, rackReady: true, float/glow off)",
+        "purpose": "Immediate open 12-silhouette shelf wall and static Inspection Stage when prefers-reduced-motion: reduce is active."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Basalt Wall Circular Arrow CTA",
+      "kind": "button",
+      "refersTo": "button-hero-arrow",
+      "description": "44px circular hairline arrow button anchored beneath Form. / Craft. / Motion. on the unblurred Frame 0 basalt wall.",
+      "html": "<button type=\"button\" class=\"ds-btn-hero-arrow\" aria-label=\"Enter showroom\"><svg class=\"ds-btn-hero-arrow-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-hero-arrow { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.3); background: rgba(0, 0, 0, 0.15); backdrop-filter: blur(4px); color: var(--foreground, #f5f3ef); cursor: pointer; transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease; } .ds-btn-hero-arrow:hover { border-color: var(--foreground, #f5f3ef); background: var(--foreground, #f5f3ef); color: var(--background, #0c0c0c); } .ds-btn-hero-arrow:focus-visible { outline: 2px solid var(--foreground, #f5f3ef); outline-offset: 4px; } .ds-btn-hero-arrow-icon { width: 16px; height: 16px; transition: transform 0.3s ease; } .ds-btn-hero-arrow:hover .ds-btn-hero-arrow-icon { transform: translateX(2px); }"
+    },
+    {
+      "name": "Shared TopNav Header",
+      "kind": "nav",
+      "description": "Fixed minimal header shared across / and /archive with KA geometric chevron monogram, micro-links, and two-line index trigger.",
+      "html": "<header class=\"ds-topnav\"><a href=\"#home\" class=\"ds-topnav-mark\" aria-label=\"Kinetic Atelier Home\"><svg width=\"26\" height=\"22\" viewBox=\"0 0 24 20\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2 2V18M2 10L10 2M2 10L10 18M14 18L19 2L22 18\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/></svg></a><nav class=\"ds-topnav-links\" aria-label=\"Primary atelier navigation\"><a href=\"#showroom\">SHOWROOM</a><a href=\"#archive\">ARCHIVE</a><button type=\"button\">ATELIER</button><button type=\"button\">RESERVE</button></nav><button type=\"button\" class=\"ds-topnav-index\" aria-label=\"Open atelier index\"><span></span><span></span></button></header>",
+      "css": ".ds-topnav { display: flex; width: 100%; max-width: 1440px; align-items: center; justify-content: space-between; padding: 20px 24px; background: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), transparent); color: var(--foreground, #f5f3ef); } .ds-topnav-mark { display: inline-flex; color: var(--foreground, #f5f3ef); transition: opacity 0.2s ease; } .ds-topnav-mark:hover { opacity: 0.8; } .ds-topnav-links { display: flex; align-items: center; gap: 32px; font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.22em; } .ds-topnav-links a, .ds-topnav-links button { border: none; background: transparent; padding: 0; color: rgba(245, 243, 239, 0.8); font: inherit; letter-spacing: inherit; text-decoration: none; cursor: pointer; transition: color 0.2s ease; } .ds-topnav-links a:hover, .ds-topnav-links button:hover { color: var(--foreground, #f5f3ef); } .ds-topnav-index { display: flex; width: 40px; height: 40px; flex-direction: column; align-items: center; justify-content: center; gap: 6px; border-radius: 9999px; border: 1px solid rgba(245, 243, 239, 0.2); background: rgba(12, 12, 12, 0.45); backdrop-filter: blur(12px); color: var(--foreground, #f5f3ef); cursor: pointer; transition: border-color 0.2s ease, background-color 0.2s ease; } .ds-topnav-index span { display: block; width: 16px; height: 1px; background: currentColor; } .ds-topnav-index:hover { border-color: rgba(245, 243, 239, 0.55); background: rgba(12, 12, 12, 0.8); }"
+    },
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Full-width high-contrast Stone-Bone RESERVE SILHOUETTE trigger inside the Inspection Stage HUD.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><span>RESERVE SILHOUETTE</span><span class=\"ds-btn-primary-meta\"><span>EU 42</span><svg class=\"ds-btn-primary-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></span></button>",
+      "css": ".ds-btn-primary { display: flex; width: 100%; align-items: center; justify-content: space-between; border: none; border-radius: 12px; background: var(--foreground, #f5f3ef); color: var(--background, #0c0c0c); padding: 16px 24px; font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 0.18em; cursor: pointer; transition: opacity 0.2s ease; } .ds-btn-primary:hover { opacity: 0.92; } .ds-btn-primary:focus-visible { outline: 2px solid var(--foreground, #f5f3ef); outline-offset: 2px; } .ds-btn-primary-meta { display: inline-flex; align-items: center; gap: 8px; font-variant-numeric: tabular-nums; } .ds-btn-primary-icon { width: 16px; height: 16px; transition: transform 0.2s ease; } .ds-btn-primary:hover .ds-btn-primary-icon { transform: translateX(4px); }"
+    },
+    {
+      "name": "Secondary Action Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Hairline-bordered secondary action used to modify a confirmed reservation selection.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><svg class=\"ds-btn-secondary-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/></svg><span>MODIFY SELECTION</span></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; border-radius: 8px; border: 1px solid rgba(245, 243, 239, 0.22); background: transparent; color: rgba(245, 243, 239, 0.85); padding: 10px 14px; font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.14em; cursor: pointer; transition: border-color 0.2s ease, color 0.2s ease; } .ds-btn-secondary:hover { border-color: rgba(245, 243, 239, 0.55); color: var(--foreground, #f5f3ef); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--foreground, #f5f3ef); outline-offset: 2px; } .ds-btn-secondary-icon { width: 14px; height: 14px; }"
+    },
+    {
+      "name": "Archive Frosted Pill CTA",
+      "kind": "button",
+      "refersTo": "button-pill-frost",
+      "description": "Frosted obsidian pill CTA linking the unlocked brushed-aluminum Wall Rack to the 16-silhouette /archive gallery.",
+      "html": "<a href=\"#archive\" class=\"ds-btn-frost-pill\"><span>FULL ARCHIVE (16)</span><svg class=\"ds-btn-frost-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+      "css": ".ds-btn-frost-pill { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; border-radius: 9999px; border: 1px solid rgba(245, 243, 239, 0.28); background: rgba(12, 12, 12, 0.75); backdrop-filter: blur(24px); color: var(--foreground, #f5f3ef); padding: 12px 24px; font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; font-variant-numeric: tabular-nums; text-decoration: none; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.65); transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease; } .ds-btn-frost-pill:hover { border-color: var(--foreground, #f5f3ef); background: var(--foreground, #f5f3ef); color: var(--background, #0c0c0c); } .ds-btn-frost-pill:focus-visible { outline: 2px solid var(--foreground, #f5f3ef); outline-offset: 2px; } .ds-btn-frost-icon { width: 14px; height: 14px; transition: transform 0.2s ease; } .ds-btn-frost-pill:hover .ds-btn-frost-icon { transform: translate(2px, -2px); }"
+    },
+    {
+      "name": "Stage Close Icon Button",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "Circular 40px dismiss button on the Inspection Stage top bar that inverts to Stone-Bone on hover.",
+      "html": "<button type=\"button\" class=\"ds-btn-icon\" aria-label=\"Close inspection stage\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button>",
+      "css": ".ds-btn-icon { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 9999px; border: 1px solid rgba(245, 243, 239, 0.22); background: rgba(12, 12, 12, 0.6); color: var(--foreground, #f5f3ef); cursor: pointer; transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease; } .ds-btn-icon:hover { border-color: rgba(245, 243, 239, 0.6); background: var(--foreground, #f5f3ef); color: var(--background, #0c0c0c); } .ds-btn-icon:focus-visible { outline: 2px solid var(--foreground, #f5f3ef); outline-offset: 2px; }"
+    },
+    {
+      "name": "Archive Category Filter Pills",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "Category filter pills switching between ALL, COLLECTOR, ATELIER LOWS, and TAILORED FOOTWEAR on /archive.",
+      "html": "<div class=\"ds-filter-row\"><button type=\"button\" class=\"ds-chip-filter is-active\" aria-pressed=\"true\">ALL (16)</button><button type=\"button\" class=\"ds-chip-filter\" aria-pressed=\"false\">COLLECTOR (6)</button><button type=\"button\" class=\"ds-chip-filter\" aria-pressed=\"false\">ATELIER LOWS (5)</button></div>",
+      "css": ".ds-filter-row { display: flex; align-items: center; gap: 6px; } .ds-chip-filter { border: 1px solid rgba(245, 243, 239, 0.14); border-radius: 9999px; background: transparent; color: rgba(245, 243, 239, 0.7); padding: 6px 14px; font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.18em; font-variant-numeric: tabular-nums; white-space: nowrap; cursor: pointer; transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease; } .ds-chip-filter:hover { border-color: rgba(245, 243, 239, 0.35); color: var(--foreground, #f5f3ef); } .ds-chip-filter.is-active { border-color: var(--foreground, #f5f3ef); background: var(--foreground, #f5f3ef); color: var(--background, #0c0c0c); } .ds-chip-filter:focus-visible { outline: 2px solid var(--foreground, #f5f3ef); outline-offset: 2px; }"
+    },
+    {
+      "name": "Colorway Swatch Chip",
+      "kind": "chip",
+      "refersTo": "chip-colorway",
+      "description": "Pill selector combining a 10px colorway swatch dot and colorway name; drives stage radial illumination.",
+      "html": "<div class=\"ds-chip-row\"><button type=\"button\" class=\"ds-chip-colorway is-active\" aria-pressed=\"true\"><span class=\"ds-chip-dot\" style=\"background:#d6d3d1\"></span><span>Warm Bone / Chalk</span></button><button type=\"button\" class=\"ds-chip-colorway\" aria-pressed=\"false\"><span class=\"ds-chip-dot\" style=\"background:#785c48\"></span><span>Espresso / Mocha</span></button></div>",
+      "css": ".ds-chip-row { display: flex; flex-wrap: wrap; gap: 8px; } .ds-chip-colorway { display: inline-flex; align-items: center; gap: 8px; border-radius: 9999px; border: 1px solid rgba(245, 243, 239, 0.2); background: transparent; color: rgba(245, 243, 239, 0.72); padding: 6px 14px; font-family: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 12px; cursor: pointer; transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease; } .ds-chip-colorway:hover { border-color: rgba(245, 243, 239, 0.45); color: var(--foreground, #f5f3ef); } .ds-chip-colorway.is-active { border-color: var(--foreground, #f5f3ef); background: rgba(245, 243, 239, 0.14); color: var(--foreground, #f5f3ef); } .ds-chip-colorway:focus-visible { outline: 2px solid var(--foreground, #f5f3ef); outline-offset: 2px; } .ds-chip-dot { width: 10px; height: 10px; border-radius: 9999px; border: 1px solid rgba(245, 243, 239, 0.3); flex-shrink: 0; }"
+    },
+    {
+      "name": "EU Size Selector",
+      "kind": "chip",
+      "refersTo": "chip-size",
+      "description": "Tabular-numeral size button matrix inverting to Stone-Bone fill when selected.",
+      "html": "<div class=\"ds-size-grid\"><button type=\"button\" class=\"ds-chip-size\" aria-pressed=\"false\">40</button><button type=\"button\" class=\"ds-chip-size\" aria-pressed=\"false\">41</button><button type=\"button\" class=\"ds-chip-size is-active\" aria-pressed=\"true\">42</button><button type=\"button\" class=\"ds-chip-size\" aria-pressed=\"false\">43</button></div>",
+      "css": ".ds-size-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 240px; } .ds-chip-size { border-radius: 8px; border: 1px solid rgba(245, 243, 239, 0.18); background: rgba(12, 12, 12, 0.45); color: rgba(245, 243, 239, 0.82); padding: 10px 0; font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; cursor: pointer; transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease; } .ds-chip-size:hover { border-color: rgba(245, 243, 239, 0.48); color: var(--foreground, #f5f3ef); } .ds-chip-size.is-active { border-color: var(--foreground, #f5f3ef); background: var(--foreground, #f5f3ef); color: var(--background, #0c0c0c); } .ds-chip-size:focus-visible { outline: 2px solid var(--foreground, #f5f3ef); outline-offset: 2px; }"
+    },
+    {
+      "name": "Borderless Archive Gallery Slot",
+      "kind": "card",
+      "refersTo": "gallery-item",
+      "description": "Unboxed silhouette display with bg-black/90 contact line, tonal radial glow, and 1px hairline metadata footer.",
+      "html": "<button type=\"button\" class=\"ds-gallery-item\"><div class=\"ds-gallery-stage\"><div class=\"ds-gallery-glow\" aria-hidden=\"true\"></div><div class=\"ds-gallery-shadow\" aria-hidden=\"true\"></div></div><div class=\"ds-gallery-meta\"><div class=\"ds-gallery-top\"><span>KA-01</span><span>COLLECTOR</span></div><div class=\"ds-gallery-title-row\"><span class=\"ds-gallery-title\">SAIL / OBSIDIAN COURT LOW</span><span class=\"ds-gallery-price\">$780</span></div><div class=\"ds-gallery-sub\"><span>3 Colorways</span><span class=\"ds-gallery-inspect\">INSPECT <svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></span></div></div></button>",
+      "css": ".ds-gallery-item { position: relative; display: flex; width: 100%; max-width: 300px; flex-direction: column; border: none; background: transparent; padding: 0; color: var(--foreground, #f5f3ef); text-align: left; cursor: pointer; } .ds-gallery-item:focus-visible { outline: 2px solid var(--foreground, #f5f3ef); outline-offset: 4px; } .ds-gallery-stage { position: relative; display: flex; height: 150px; width: 100%; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 16px; } .ds-gallery-glow { position: absolute; inset: 12px; border-radius: 9999px; opacity: 0.2; filter: blur(24px); background: radial-gradient(circle at 50% 50%, rgba(212, 196, 168, 0.22) 0%, transparent 72%); transition: opacity 0.5s ease; } .ds-gallery-item:hover .ds-gallery-glow { opacity: 0.75; } .ds-gallery-shadow { width: 176px; height: 4px; border-radius: 9999px; background: rgba(0, 0, 0, 0.9); filter: blur(3px); transition: width 0.5s ease, opacity 0.5s ease; } .ds-gallery-item:hover .ds-gallery-shadow { width: 144px; opacity: 0.45; } .ds-gallery-meta { margin-top: 8px; width: 100%; border-top: 1px solid rgba(245, 243, 239, 0.12); padding-top: 16px; transition: border-color 0.3s ease; } .ds-gallery-item:hover .ds-gallery-meta { border-color: rgba(245, 243, 239, 0.4); } .ds-gallery-top { display: flex; justify-content: space-between; font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.2em; color: var(--muted, rgba(245, 243, 239, 0.64)); font-variant-numeric: tabular-nums; } .ds-gallery-title-row { margin-top: 8px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; } .ds-gallery-title { font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 18px; font-weight: 300; letter-spacing: -0.015em; } .ds-gallery-price { font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 14px; font-weight: 300; color: rgba(245, 243, 239, 0.9); font-variant-numeric: tabular-nums; } .ds-gallery-sub { margin-top: 8px; display: flex; align-items: center; justify-content: space-between; font-family: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 12px; color: var(--muted, rgba(245, 243, 239, 0.64)); } .ds-gallery-inspect { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-grotesk), 'Space Grotesk', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.18em; color: rgba(245, 243, 239, 0.85); transition: transform 0.2s ease; } .ds-gallery-item:hover .ds-gallery-inspect { transform: translateX(2px); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Unveiled Gallery Wall",
+    "overview": "Kinetic Atelier opens directly onto razor-sharp Frame 0 of a dark veined basalt storefront facade—with zero frost veil, splash loader, or preloader blur—anchoring light three-line display typography (Form. / Craft. / Motion.) and a circular hairline arrow CTA directly onto the physical stone wall (left-[9%] top-[34%]). Framed by a minimal shared TopNav (KA geometric chevron monogram, centered micro-links SHOWROOM / ARCHIVE / ATELIER / RESERVE, two-line architectural index button, and slide-over directory drawer isolated outside GSAP's pin wrapper), scroll momentum pans the wall-anchored copy leftward (0.0 -> 0.22) while scrubbing 240 native 24fps -q:v 95 WebP frames (delogo=x=1132:y=572:w=56:h=56) on a HiDPI <canvas> (0.0 -> 0.84) into a warm microcement interior featuring three wide brushed-aluminum floating shelves (27.0%, 46.4%, 66.9%) across four columns (26.0%, 42.0%, 58.0%, 74.0%, KA-01–KA-12).\n\nSilhouettes settle onto the aluminum ledges with 0px bottom padding, warm museum lighting (brightness-[0.95] contrast-[0.96] sepia-[0.08]), tight bg-black/90 outsole ambient occlusion lines, scaleY(-1) metallic sheen reflections masked via rgba(0,0,0,0.95), and directional wall shadows. Selecting any silhouette from the Wall Rack or the 16-silhouette /archive lookbook (Season 26 Archive.) transitions via Motion layoutId into a borderless full-screen frosted Inspection Stage (bg-black/75 backdrop-blur-2xl) where footwear floats in pure vertical suspension (y: [-6, 6, -6], rotate: 0) over a breathing tonal radial spotlight and \"RESERVE SILHOUETTE\" allocation HUD.",
+    "keyCharacteristics": [
+      "Unveiled architectural entrance opening straight onto sharp Frame 0 of the dark veined basalt facade (Form. / Craft. / Motion.), eliminating artificial fullscreen frost veils and grid overlays.",
+      "Shared minimal TopNav (KA geometric chevron monogram, SHOWROOM / ARCHIVE / ATELIER / RESERVE, contextual RETURN TO ENTRANCE pill, two-line index button, and #0e0e0e/96 slide-over drawer) mounted outside GSAP's .pin-spacer wrapper.",
+      "240 native 24fps -q:v 95 WebP frames (1280x720, delogo=x=1132:y=572:w=56:h=56) scrubbed on a min(dpr, 2) HiDPI <canvas>, settling KA-01–KA-12 flush onto three wide brushed-aluminum shelves (27.0%, 46.4%, 66.9% x 26.0%, 42.0%, 58.0%, 74.0%).",
+      "Physical aluminum shelf grounding: 0px outsole padding, brightness-[0.95] contrast-[0.96] sepia-[0.08] lighting, bg-black/90 outsole AO contact line, scaleY(-1) metallic reflection masked from rgba(0,0,0,0.95), directional wall shadows, and inward-facing left column (colIdx === 0).",
+      "Pure weightless vertical float (y: [-6, 6, -6], 4.5s, rotate: 0) inside the shared bg-black/75 backdrop-blur-2xl Inspection Stage, unified with /archive (Season 26 Archive., 16 tonal luxury silhouettes)."
+    ],
+    "rules": [
+      {
+        "name": "The Stage-Only Chromatic Rule",
+        "body": "Brand chrome, TopNav, basalt hero copy, and aluminum rack overlays stay strictly within Matte Obsidian (#0c0c0c / #0e0e0e) and Warm Stone-Bone (#f5f3ef); tonal mineral hues enter solely as Inspection Stage radial spotlights, /archive hover glows, 10px swatch dots, plinth rim shadows, and reservation check badges.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hairline Boundary Rule",
+        "body": "Structural separation relies on 1px hairlines (0.12–0.28 opacity at rest, 0.35–0.60 on hover) and frosted backdrop blur rather than enclosed card boxes or opaque fills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Architectural Voice Rule",
+        "body": "Display statements (Form. / Craft. / Motion., Season 26 Archive.) and silhouette headings (InspectionStage, /archive grid, drawer route links) hold weight 300 (font-light) with negative tracking (-0.015em to -0.03em), reserving 500–600 weight strictly for 11px–14px tracked uppercase labels and primary action buttons.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Metric Rule",
+        "body": "Every model code (KA-01–KA-16), price, mobile rail counter (01 / 12), filter count, EU size (39–45), mass figure, and allocation code (KA26-...) must enable tabular-nums so interactive state changes never shift alignment.",
+        "section": "typography"
+      },
+      {
+        "name": "The Museum Shelf Grounding Rule",
+        "body": "Every desktop Wall Rack silhouette must sit at 0px bottom padding (object-bottom -translate-y-full) on the aluminum ledge with brightness-[0.95] contrast-[0.96] sepia-[0.08], a tight bg-black/90 outsole AO contact line, directional back-wall shadow, and a scaleY(-1) metallic sheen reflection masked via rgba(0,0,0,0.95).",
+        "section": "elevation"
+      },
+      {
+        "name": "The Borderless Stage Rule",
+        "body": "Footwear cutouts across the Wall Rack, /archive grid, and Inspection Stage never sit inside opaque card rectangles; separation comes strictly from AO contact lines, drop-shadow, radial tonal light, and a single 1px bottom hairline footer in /archive.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Sibling Attenuation Rule",
+        "body": "Hovering one silhouette on the Wall Rack never introduces a card border or box shadow; instead, the focused shoe lifts (y: -10, scale: rowScale * 1.07, zIndex: 30) with a -bottom-8 hairline price tag while sibling slots dim to 0.6 opacity.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do open / directly onto razor-sharp Frame 0 of the dark veined basalt facade (Form. / Craft. / Motion.) with zero fullscreen frost veil, blur blocker, or grid overlay.",
+      "Do keep TopNav (KA monogram, SHOWROOM / ARCHIVE / ATELIER / RESERVE, RETURN TO ENTRANCE, two-line index button & slide-over drawer) mounted outside GSAP's .pin-spacer wrapper and share it identically across / and /archive.",
+      "Do seat all 12 Wall Rack silhouettes flush on the 3 brushed-aluminum shelves (0px bottom padding, brightness-[0.95] contrast-[0.96] sepia-[0.08], bg-black/90 outsole AO line, scaleY(-1) metallic sheen reflection masked via rgba(0,0,0,0.95), and directional wall shadows).",
+      "Do keep Plus Jakarta Sans weight 300 (font-light) for primary display headlines (Form. / Craft. / Motion., Season 26 Archive.) and tabular-nums on every code, price, mobile counter (01 / 12), filter count, EU size, mass figure, and allocation ID.",
+      "Do pause Lenis whenever the slide-over directory drawer or InspectionStage is open, keep InspectionStage strictly vertical (rotate: 0), and honor prefers-reduced-motion: reduce by jumping <canvas> to frame 240 and unlocking the rack immediately."
+    ],
+    "donts": [
+      "Don't reintroduce V3 frosted hero veils, 6x4 threshold grids, 3x4 glass-cubby coordinates, #ffe4b5 LED rim gradients, or saturated neon colorway accents.",
+      "Don't enclose Wall Rack silhouettes, /archive lookbook items, or the Inspection Stage inside bordered rectangular modal or card boxes.",
+      "Don't mount fixed headers or AnimatePresence slide-over drawers inside GSAP's pinned trigger container where .pin-spacer transforms break fixed positioning.",
+      "Don't add mouse-tilt parallax or Y-axis rotation to the Inspection Stage footwear cutout; keep rotate: 0 pure weightless vertical float.",
+      "Don't use generic retail terms (product, variant, card, modal, checkout) in UI copy; use Silhouette, Colorway, Rack Slot / Wall Rack, Inspection Stage, and Reservation."
+    ]
+  }
+}
